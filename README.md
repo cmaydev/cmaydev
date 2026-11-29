@@ -1,24 +1,42 @@
- 👋 Hi, I'm Cliff May
+![Cliff May — Infrastructure Engineering](assets/profile-header.svg)
 
-Welcome to my GitHub!
+# Cliff May
 
-I'm a data-driven problem solver transitioning into the world of **data science**, **AI/ML**, and **web-based business intelligence (BI)** applications. My background in systems reliability, SCADA networks, and cybersecurity gives me a unique perspective on connecting real-world operations with intelligent, data-informed solutions.
+### Network Operations | Linux | Infrastructure Engineering
 
- 🔍 What I’m Focused On
-- Building interactive **data dashboards** and **BI tools** using Python, Flask, and Streamlit  
-- Exploring **machine learning models** for operational efficiency and predictive analytics  
-- Developing full-stack apps that turn raw data into actionable visual insights  
-- Strengthening skills in **SQL**, **Power BI**, **Pandas**, and **API integrations**
+I'm transitioning into technology infrastructure and network operations, building practical engineering skills through a dedicated physical and virtual laboratory environment.
 
- 🧠 Background Snapshot
-- A.S. in Cybersecurity | Ivy Tech Community College  
-- Former Controls & Reliability Technician working with SCADA and data systems  
-- Strong foundation in technical troubleshooting, system analytics, and team leadership  
-- Currently transitioning from emergency services and industrial systems into tech
+My background in emergency services, industrial controls, systems reliability, and cybersecurity informs my approach to troubleshooting, operational resilience, and incident management.
 
- 💡 Project Goals
-- Create web-based BI dashboards that visualize key metrics in real time  
-- Build and deploy ML models to automate decision-making  
-- Contribute to open-source projects that merge physical systems with digital intelligence
+## Current Technical Focus
 
-Let’s connect on [LinkedIn](https://www.linkedin.com/in/clifford-may-a56b921b3) — or explore my repos below to see what I’m building!
+- Network engineering and Cisco networking
+- Linux systems administration
+- Infrastructure monitoring and observability
+- Python scripting and infrastructure automation
+- Cloud computing and platform engineering
+- Network resilience and incident investigation
+
+## Engineering Laboratory
+
+My personal infrastructure laboratory provides a hands-on environment for developing and validating technical skills.
+
+Technologies currently used or explored include Cisco IOS, Red Hat Enterprise Linux, Ubuntu Server, Raspberry Pi, OpenWrt, Docker, Nextcloud, Tailscale, Uptime Kuma, Python, PowerShell, and AWS.
+
+## Professional Development
+
+I am currently developing my capabilities in network operations and infrastructure administration, with a long-term focus on cloud, platform, and AI infrastructure engineering.
+
+My portfolio documents technical implementations, engineering decisions, troubleshooting procedures, verified results, and lessons learned.
+
+## Engineering Principles
+
+- Build with reliability and security in mind.
+- Verify results rather than assume success.
+- Document technical decisions and operational procedures.
+- Develop repeatable solutions through automation.
+- Continuously improve through practical experience.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/clifford-may-a56b921b3)
