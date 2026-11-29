@@ -27,7 +27,7 @@ Technologies currently used or explored include Cisco IOS, Red Hat Enterprise Li
 
 I am currently developing my capabilities in network operations and infrastructure administration, with a long-term focus on cloud, platform, and AI infrastructure engineering.
 
-My portfolio documents technical implementations, engineering decisions, troubleshooting procedures, verified results, and lessons learned.
+I am building a portfolio to document technical implementations, engineering decisions, troubleshooting procedures, verified results, and lessons learned as projects mature.
 
 ## Engineering Principles
 
